@@ -2,6 +2,6 @@ plugins { id 'com.android.application' }
 android {
  namespace 'com.avelix.school'
  compileSdk 35
- defaultConfig { applicationId 'com.avelix.school'; minSdk 26; targetSdk 34; versionCode 28; versionName '2.6.2' }
+ defaultConfig { applicationId 'com.avelix.school'; minSdk 26; targetSdk 34; versionCode 29; versionName '2.7' }
  compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
 }
